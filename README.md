@@ -8,7 +8,7 @@ ainsi que les menus, les options, les sauvegardes et les fiches des victimes.
 
 ## Télécharger
 
-👉 **[Dernière version : Installer_Traduction_FR_Corpse_Party.exe](../../releases/latest)**
+👉 **[Télécharger Installer_Traduction_FR_Corpse_Party.exe](https://github.com/EchiRen/Corpse-Party-2016-Traduction-FR/raw/main/Installer_Traduction_FR_Corpse_Party.exe)** (8 Mo)
 
 Ce dépôt ne contient **aucun fichier du jeu** : l'installateur applique uniquement le texte français
 (et quelques images refaites) sur votre propre copie du jeu, en gardant une sauvegarde des fichiers d'origine.
